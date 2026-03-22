@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MK Loading | Application</title>
+  <link rel="icon" href="mk-icon.png" type="image/png">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="mk.css">
+</head>
+<body data-page="apply">
+  
+<header class="site-header">
+  <div class="top-strip">
+    <div class="shell top-strip-inner">
+      <p>Applications / Inquiries: +63 997 806 7934</p>
+      <p>Facebook: MK Loading</p>
+    </div>
+  </div>
+  <div class="shell navbar">
+    <a class="brand" href="index.html" aria-label="MK Loading home">
+      <img src="mk-logo.svg" alt="MK Loading logo" class="mk-brand-logo">
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navWrap" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-wrap" id="navWrap">
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html" data-nav="home" data-mk="nav.home">Home</a>
+        <a href="plans.html" data-nav="plans" data-mk="nav.plans">Plans</a>
+        <a href="coverage.html" data-nav="coverage" data-mk="nav.coverage">Coverage</a>
+        <a href="apply.html" data-nav="apply" data-mk="nav.apply">Application</a>
+        <a href="support.html" data-nav="support" data-mk="nav.support">Support</a>
+        <a href="faq.html" data-nav="faq" data-mk="nav.faq">FAQs</a>
+        <a href="contact.html" data-nav="contact" data-mk="nav.contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <label class="lang-wrap">
+          <span data-mk="nav.lang">Language</span>
+          <select id="mkLangSelect" aria-label="Language selection">
+            <option value="en" selected>English</option>
+            <option value="tl">Taglish</option>
+          </select>
+        </label>
+        <a class="btn btn-primary" href="../index.html" target="_blank" rel="noopener" data-mk="nav.mainsite">Main Site</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+  <main class="page-main">
+    
+<div class="shell">
+  <section class="page-banner">
+    <div class="page-banner-inner">
+      <div>
+        <span class="page-kicker" data-mk="apply.kicker">Application</span>
+        <h1 data-mk="apply.title">Apply for MK Loading fiber service.</h1>
+        <p data-mk="apply.text">For quickest processing, call or text these details first so the team can call you back and continue validation.</p>
+      </div>
+      <div class="banner-side">
+        <span class="banner-pill" data-mk="apply.p1">English default</span>
+        <span class="banner-pill" data-mk="apply.p2">Fast call/text follow-up</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-panel grid-two">
+    <div class="form-card mk-light-card">
+      <span class="page-kicker" data-mk="apply.detailsk">Customer Details Needed</span>
+      <h2 data-mk="apply.detailst">Customer details needed</h2>
+      <ol class="mk-readable-list mk-numbered">
+        <li data-mk="apply.d1">Name</li>
+        <li data-mk="apply.d2">Barangay</li>
+        <li data-mk="apply.d3">Complete address</li>
+        <li data-mk="apply.d4">Landmark</li>
+        <li data-mk="apply.d5">Preferred plan</li>
+        <li data-mk="apply.d6">Mobile number</li>
+      </ol>
+      <div class="form-actions">
+        <a class="btn btn-primary" href="sms:+639978067934?body=Hi%20MK%20Loading!%0AName%3A%20%0ABarangay%3A%20%0AComplete%20Address%3A%20%0ALandmark%3A%20%0APreferred%20Plan%3A%20%E2%82%B9800%0AMobile%20Number%3A%20" data-mk="apply.textbtn">Text Details</a>
+        <a class="btn btn-secondary" href="tel:+639978067934" data-mk="apply.callbtn">Call Now</a>
+      </div>
+    </div>
+
+    <div class="form-card mk-light-card">
+      <span class="page-kicker" data-mk="apply.nextk">What Happens Next?</span>
+      <h2 data-mk="apply.nextt">What happens next?</h2>
+      <ol class="mk-readable-list mk-numbered">
+        <li data-mk="apply.n1">We review your name, address, barangay, landmark, and preferred plan.</li>
+        <li data-mk="apply.n2">We validate whether your location is serviceable.</li>
+        <li data-mk="apply.n3">We coordinate installation requirements and available schedule.</li>
+        <li data-mk="apply.n4">Once confirmed, your line is installed and activated.</li>
+      </ol>
+      <div class="mk-recommend-box">
+        <h4 data-mk="apply.rect">Recommended</h4>
+        <p data-mk="apply.recd">For the fastest review, call or text first, then follow up through Facebook if needed.</p>
+        <a class="btn btn-secondary" href="https://www.facebook.com/profile.php?id=61577050363615" target="_blank" rel="noopener" data-mk="apply.fb">Facebook</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+  </main>
+  
+<footer class="footer">
+  <div class="shell">
+    <div class="footer-card">
+      <div class="footer-row">
+        <div class="footer-copy">
+          <strong>© <span id="year"></span> MK Loading</strong><br>
+          <span data-mk="footer.line">Residential fiber internet • Carranglan, Nueva Ecija • Coverage subject to location validation</span>
+        </div>
+        <div class="footer-links small">
+          <a href="plans.html" data-mk="nav.plans">Plans</a>
+          <a href="coverage.html" data-mk="nav.coverage">Coverage</a>
+          <a href="apply.html" data-mk="nav.apply">Application</a>
+          <a href="support.html" data-mk="nav.support">Support</a>
+          <a href="faq.html" data-mk="nav.faq">FAQs</a>
+          <a href="contact.html" data-mk="nav.contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  <script src="../app.js"></script>
+  <script src="mk.js"></script>
+</body>
+</html>

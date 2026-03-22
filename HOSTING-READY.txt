@@ -1,0 +1,28 @@
+MIGZ WEBSITE — LIVE HOSTING READY
+
+This package is ready to upload to:
+- Netlify
+- cPanel / public_html
+- Vercel (static)
+- GitHub Pages
+
+Included for production use:
+- Separate pages
+- Relative internal links
+- robots.txt
+- 404.html
+- Connected Google Apps Script form endpoint
+- Optimized web images in /assets
+
+Quick publish:
+1) Extract the ZIP
+2) Upload all files to your hosting root (for cPanel: public_html)
+3) Open your domain
+4) Test:
+   - apply.html
+   - coverage.html
+   - language toggle
+   - form submission to Google Sheet
+
+Current connected Apps Script:
+https://script.google.com/macros/s/AKfycbwflBbN7Wvv6LmN3CoFlWLH4uYqCt6DJbDRzzz_rbpxqf6GOTgomIRUFumI6BVwOEUJ/exec

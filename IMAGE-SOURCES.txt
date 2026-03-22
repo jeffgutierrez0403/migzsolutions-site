@@ -1,0 +1,13 @@
+Migz Network and Data Solutions Website — Image Notes
+
+Current hero and banner visuals are custom vector illustrations created for this website build.
+They do not contain photos of people and are intended to avoid person-image licensing/copyright concerns.
+
+Files:
+- assets/hero-illustration.svg
+- assets/banner-illustration.svg
+
+Logo:
+- assets/logo.svg (primary sharp logo used by the website)
+
+Unused legacy files from earlier drafts may remain in the folder for archive purposes, but the live website now points to the custom illustrations above.

@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1200" role="img" aria-label="Illustration of a connected smart home with fiber router and devices">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07182f"/>
+      <stop offset="45%" stop-color="#0b2450"/>
+      <stop offset="100%" stop-color="#0e2e63"/>
+    </linearGradient>
+    <radialGradient id="haloBlue" cx="18%" cy="18%" r="60%">
+      <stop offset="0%" stop-color="#25c7ff" stop-opacity=".6"/>
+      <stop offset="45%" stop-color="#25c7ff" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="#25c7ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="haloGold" cx="84%" cy="22%" r="42%">
+      <stop offset="0%" stop-color="#72e8ff" stop-opacity=".5"/>
+      <stop offset="40%" stop-color="#72e8ff" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="#72e8ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity=".2"/>
+      <stop offset="100%" stop-color="#d7ebff" stop-opacity=".06"/>
+    </linearGradient>
+    <linearGradient id="cyanStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#27ddff"/>
+      <stop offset="100%" stop-color="#4f7cff"/>
+    </linearGradient>
+    <linearGradient id="goldStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#95e2ff"/>
+      <stop offset="100%" stop-color="#6f7cff"/>
+    </linearGradient>
+    <linearGradient id="routerFace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f9fcff"/>
+      <stop offset="100%" stop-color="#d9ecff"/>
+    </linearGradient>
+    <filter id="glowBlue" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.2  0 0 0 0 0.78  0 0 0 0 1  0 0 0 1 0"/>
+    </filter>
+    <filter id="glowGold" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 1  0 0 0 0 0.75  0 0 0 0 0.35  0 0 0 1 0"/>
+    </filter>
+    <pattern id="grid" width="70" height="70" patternUnits="userSpaceOnUse">
+      <path d="M70 0H0V70" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1100" height="1200" fill="url(#bg)"/>
+  <rect width="1100" height="1200" fill="url(#grid)" opacity=".22"/>
+  <rect width="1100" height="1200" fill="url(#haloBlue)"/>
+  <rect width="1100" height="1200" fill="url(#haloGold)"/>
+
+  <g opacity=".35">
+    <path d="M-40 250C180 220 210 95 390 120C560 142 610 320 765 320C907 320 998 225 1150 248" fill="none" stroke="#24c7ff" stroke-opacity=".42" stroke-width="3"/>
+    <path d="M-30 325C210 302 260 170 430 185C612 200 692 382 852 381C985 380 1070 305 1150 322" fill="none" stroke="#4b7fff" stroke-opacity=".34" stroke-width="2"/>
+    <path d="M-10 1030C240 1015 360 925 485 910C675 885 720 1015 917 1015C1010 1015 1080 980 1140 943" fill="none" stroke="#27ddff" stroke-opacity=".24" stroke-width="3"/>
+  </g>
+
+  <g opacity=".28">
+    <path d="M40 1040L220 860" stroke="#4ebeff" stroke-width="4" stroke-linecap="round"/>
+    <path d="M90 1075L305 860" stroke="#4ebeff" stroke-width="2" stroke-linecap="round"/>
+    <path d="M870 0L700 160" stroke="#25c7ff" stroke-width="4" stroke-linecap="round"/>
+    <path d="M950 0L760 195" stroke="#25c7ff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Floating network orb -->
+  <g transform="translate(185 205)">
+    <circle r="92" fill="none" stroke="url(#cyanStroke)" stroke-width="4"/>
+    <circle r="116" fill="none" stroke="#29d1ff" stroke-opacity=".16" stroke-width="10" filter="url(#glowBlue)"/>
+    <path d="M-75 0H75M0-75V75M-58-38C-24-8 24 8 58 38M-58 38C-24 8 24-8 58-38" fill="none" stroke="#b9f1ff" stroke-opacity=".78" stroke-width="3" stroke-linecap="round"/>
+    <circle r="8" fill="#72e8ff"/>
+  </g>
+
+  <!-- Smart home shell -->
+  <g transform="translate(620 360)">
+    <path d="M-220 180L0 0L220 180" fill="none" stroke="url(#cyanStroke)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-165 190V410H165V190" fill="url(#card)" stroke="rgba(255,255,255,.12)" stroke-width="2"/>
+    <path d="M-18 410V265H90V410" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.16)" stroke-width="2"/>
+    <rect x="-125" y="240" width="74" height="64" rx="12" fill="rgba(255,255,255,.14)" stroke="rgba(255,255,255,.18)" stroke-width="2"/>
+    <rect x="50" y="240" width="74" height="64" rx="12" fill="rgba(255,255,255,.14)" stroke="rgba(255,255,255,.18)" stroke-width="2"/>
+    <circle cx="-88" cy="272" r="5" fill="#29d1ff"/>
+    <circle cx="88" cy="272" r="5" fill="#72e8ff"/>
+    <g transform="translate(0 88)">
+      <path d="M-66 25C-46-22 46-22 66 25" fill="none" stroke="#bdf2ff" stroke-width="10" stroke-linecap="round"/>
+      <path d="M-44 25C-28-6 28-6 44 25" fill="none" stroke="#bdf2ff" stroke-width="8" stroke-linecap="round"/>
+      <path d="M-18 25C-11 12 11 12 18 25" fill="none" stroke="#bdf2ff" stroke-width="7" stroke-linecap="round"/>
+      <circle cy="25" r="6" fill="#72e8ff"/>
+    </g>
+  </g>
+
+  <!-- Router -->
+  <g transform="translate(605 905)">
+    <ellipse cx="0" cy="86" rx="220" ry="40" fill="#0b1e3d"/>
+    <ellipse cx="0" cy="86" rx="160" ry="22" fill="#143461"/>
+    <ellipse cx="0" cy="86" rx="100" ry="14" fill="#1f5c8d" opacity=".55"/>
+    <rect x="-140" y="-28" width="280" height="118" rx="28" fill="url(#routerFace)" stroke="#ffffff" stroke-opacity=".32" stroke-width="2"/>
+    <rect x="-128" y="-16" width="256" height="94" rx="24" fill="rgba(255,255,255,.14)" stroke="rgba(31,92,141,.12)" stroke-width="2"/>
+    <rect x="-95" y="6" width="190" height="20" rx="10" fill="#eaf7ff"/>
+    <circle cx="-68" cy="16" r="5" fill="#25c7ff"/>
+    <circle cx="-44" cy="16" r="5" fill="#25c7ff"/>
+    <circle cx="-20" cy="16" r="5" fill="#25c7ff"/>
+    <circle cx="4" cy="16" r="5" fill="#72e8ff"/>
+    <rect x="72" y="2" width="28" height="28" rx="10" fill="url(#cyanStroke)"/>
+    <rect x="82" y="-82" width="8" height="68" rx="4" fill="#d5ebff"/>
+    <rect x="-90" y="-82" width="8" height="68" rx="4" fill="#d5ebff"/>
+    <path d="M-86 -94C-120 -132 -128 -180 -103 -214" fill="none" stroke="#29d1ff" stroke-width="5" stroke-linecap="round"/>
+    <path d="M86 -94C120 -132 128 -180 103 -214" fill="none" stroke="#29d1ff" stroke-width="5" stroke-linecap="round"/>
+    <path d="M0 -88C0 -148 0 -193 0 -232" fill="none" stroke="#4ebeff" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-124 48H-30" stroke="url(#cyanStroke)" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Devices -->
+  <g transform="translate(890 780)">
+    <rect x="-124" y="-98" width="168" height="114" rx="15" fill="rgba(255,255,255,.09)" stroke="rgba(255,255,255,.16)" stroke-width="2"/>
+    <rect x="-110" y="-84" width="140" height="86" rx="10" fill="rgba(20,54,96,.95)" stroke="rgba(33,167,255,.34)" stroke-width="2"/>
+    <path d="M-130 34H56" stroke="#d6eafe" stroke-width="10" stroke-linecap="round"/>
+    <path d="M-64 34L-94 82H16L-12 34" fill="none" stroke="#d6eafe" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="72" y="-62" width="64" height="122" rx="16" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.22)" stroke-width="2"/>
+    <rect x="84" y="-46" width="40" height="86" rx="10" fill="rgba(20,54,96,.96)" stroke="rgba(255,176,86,.42)" stroke-width="2"/>
+    <circle cx="104" cy="50" r="6" fill="#d6eafe"/>
+  </g>
+
+  <!-- Fiber cable -->
+  <g transform="translate(850 1020)">
+    <path d="M-420 30C-280 -40 -240 60 -110 5C10 -45 90 60 190 26" fill="none" stroke="#6f7cff" stroke-width="14" stroke-linecap="round"/>
+    <path d="M-420 30C-280 -40 -240 60 -110 5C10 -45 90 60 190 26" fill="none" stroke="#95e2ff" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="-420" cy="30" r="12" fill="#72e8ff"/>
+    <circle cx="190" cy="26" r="12" fill="#25c7ff"/>
+  </g>
+</svg>

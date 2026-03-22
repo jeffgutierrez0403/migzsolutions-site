@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MK Loading | Coverage</title>
+  <link rel="icon" href="mk-icon.png" type="image/png">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="mk.css">
+</head>
+<body data-page="coverage">
+  
+<header class="site-header">
+  <div class="top-strip">
+    <div class="shell top-strip-inner">
+      <p>Applications / Inquiries: +63 997 806 7934</p>
+      <p>Facebook: MK Loading</p>
+    </div>
+  </div>
+  <div class="shell navbar">
+    <a class="brand" href="index.html" aria-label="MK Loading home">
+      <img src="mk-logo.svg" alt="MK Loading logo" class="mk-brand-logo">
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navWrap" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-wrap" id="navWrap">
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html" data-nav="home" data-mk="nav.home">Home</a>
+        <a href="plans.html" data-nav="plans" data-mk="nav.plans">Plans</a>
+        <a href="coverage.html" data-nav="coverage" data-mk="nav.coverage">Coverage</a>
+        <a href="apply.html" data-nav="apply" data-mk="nav.apply">Application</a>
+        <a href="support.html" data-nav="support" data-mk="nav.support">Support</a>
+        <a href="faq.html" data-nav="faq" data-mk="nav.faq">FAQs</a>
+        <a href="contact.html" data-nav="contact" data-mk="nav.contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <label class="lang-wrap">
+          <span data-mk="nav.lang">Language</span>
+          <select id="mkLangSelect" aria-label="Language selection">
+            <option value="en" selected>English</option>
+            <option value="tl">Taglish</option>
+          </select>
+        </label>
+        <a class="btn btn-primary" href="../index.html" target="_blank" rel="noopener" data-mk="nav.mainsite">Main Site</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+  <main class="page-main">
+    
+<div class="shell">
+  <section class="page-banner">
+    <div class="page-banner-inner">
+      <div>
+        <span class="page-kicker" data-mk="coverage.kicker">Coverage</span>
+        <h1 data-mk="coverage.title">Check service availability in Carranglan, Nueva Ecija.</h1>
+        <p data-mk="coverage.text">Final serviceability depends on exact address, landmark, and line route validation.</p>
+      </div>
+      <div class="banner-side">
+        <span class="banner-pill" data-mk="coverage.p1">Address validation required</span>
+        <span class="banner-pill" data-mk="coverage.p2">Call or text for fastest check</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-panel grid-two">
+    <div class="form-card mk-light-card">
+      <span class="page-kicker" data-mk="coverage.listk">Coverage Notes</span>
+      <h2 data-mk="coverage.listt">What to send for checking</h2>
+      <ul class="mk-readable-list">
+        <li data-mk="coverage.l1">Barangay</li>
+        <li data-mk="coverage.l2">Complete address</li>
+        <li data-mk="coverage.l3">Nearest landmark</li>
+        <li data-mk="coverage.l4">Mobile number for callback</li>
+      </ul>
+      <p class="section-note" data-mk="coverage.note">Fastest validation is through call or text with complete details.</p>
+      <a class="btn btn-primary" href="apply.html" data-mk="coverage.apply">Open Application</a>
+    </div>
+
+    <div class="form-card mk-light-card">
+      <span class="page-kicker" data-mk="coverage.mapk">Map</span>
+      <h2 data-mk="coverage.mapt">Service area reference</h2>
+      <div class="mk-map-wrap">
+        <iframe title="Carranglan Nueva Ecija map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Carranglan%2C%20Nueva%20Ecija&z=12&output=embed"></iframe>
+      </div>
+      <p class="section-note" data-mk="coverage.mapnote">Map is for general location reference only. Exact serviceability still depends on your specific address.</p>
+    </div>
+  </section>
+</div>
+
+  </main>
+  
+<footer class="footer">
+  <div class="shell">
+    <div class="footer-card">
+      <div class="footer-row">
+        <div class="footer-copy">
+          <strong>© <span id="year"></span> MK Loading</strong><br>
+          <span data-mk="footer.line">Residential fiber internet • Carranglan, Nueva Ecija • Coverage subject to location validation</span>
+        </div>
+        <div class="footer-links small">
+          <a href="plans.html" data-mk="nav.plans">Plans</a>
+          <a href="coverage.html" data-mk="nav.coverage">Coverage</a>
+          <a href="apply.html" data-mk="nav.apply">Application</a>
+          <a href="support.html" data-mk="nav.support">Support</a>
+          <a href="faq.html" data-mk="nav.faq">FAQs</a>
+          <a href="contact.html" data-mk="nav.contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  <script src="../app.js"></script>
+  <script src="mk.js"></script>
+</body>
+</html>

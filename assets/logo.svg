@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="180" viewBox="0 0 760 180" role="img" aria-label="Migz Network and Data Solutions">
+  <defs>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#24d1ff"/>
+      <stop offset="50%" stop-color="#4a6bff"/>
+      <stop offset="100%" stop-color="#b53dff"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g transform="translate(10 12)">
+    <circle cx="72" cy="78" r="56" fill="none" stroke="url(#ring)" stroke-width="8" filter="url(#glow)"/>
+    <circle cx="72" cy="78" r="47" fill="#07152b"/>
+    <path d="M35 100V55h13l17 22 17-22h13v45H82V76L69 94h-8L48 76v24z" fill="#f8fbff"/>
+    <path d="M94 55h13l18 22V55h13v45h-13L107 78v22H94z" fill="#20cfff"/>
+    <g transform="translate(148 28)">
+      <text x="0" y="46" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="800">Migz Network</text>
+      <text x="2" y="84" fill="#f6c52f" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" letter-spacing="1.4">AND DATA SOLUTIONS</text>
+    </g>
+  </g>
+</svg>
